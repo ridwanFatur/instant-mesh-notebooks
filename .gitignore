@@ -1,6 +1,17 @@
-5. Polish Images.ipynb
-outputs/
-*.pyc
-models/
-polished/
+# --- Large / generated data (never commit) ---------------------------------
+# Model checkpoints (~7 GB); see README "Weights" for the expected files
 weights/
+# Everything the notebooks write (images, meshes, voxels, triplanes, viewers)
+outputs/
+
+# --- Python / Jupyter -------------------------------------------------------
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# --- Editors / OS -----------------------------------------------------------
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*:Zone.Identifier
